@@ -1,0 +1,31 @@
+package com.workshop;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.CommandLineRunner;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.ApplicationContext;
+
+import com.workshop.setter.Employee;
+
+@SpringBootApplication
+public class SpringBootBasicApplication implements CommandLineRunner {
+
+	public static void main(String[] args) {
+		SpringApplication.run(SpringBootBasicApplication.class, args);
+	}
+
+	@Autowired
+	ApplicationContext context;
+
+	@Override
+	public void run(String... args) throws Exception {
+		Employee employee = context.getBean("employee",Employee.class);
+		System.out.println(employee);
+		
+		
+		
+
+	}
+
+}

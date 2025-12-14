@@ -1,0 +1,15 @@
+package com.bookapp.util;
+
+import java.util.List;
+
+import com.bookapp.model.Book;
+
+public class BookDetails {
+
+	List<Book> showBooks(){
+		return List.of(
+				new Book("Java",1,"Kathy",290),
+				new Book("Java",1,"Kathy",290));
+		
+	}
+}

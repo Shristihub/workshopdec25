@@ -1,0 +1,38 @@
+package com.workshop.setter;
+
+import org.springframework.stereotype.Component;
+
+@Component // class name in lowercase/ camelcase is your bean name
+public class Employee {
+
+	private String employeeName;
+	private int employeeId;
+	public Employee() {
+		super();
+	}
+	public Employee(String employeeName, int employeeId) {
+		super();
+		this.employeeName = employeeName;
+		this.employeeId = employeeId;
+	}
+	public String getEmployeeName() {
+		return employeeName;
+	}
+	public void setEmployeeName(String employeeName) {
+		this.employeeName = employeeName;
+	}
+	public int getEmployeeId() {
+		return employeeId;
+	}
+	public void setEmployeeId(int employeeId) {
+		this.employeeId = employeeId;
+	}
+	@Override
+	public String toString() {
+		return "Employee [employeeName=" + employeeName + ", employeeId=" + employeeId + "]";
+	}
+	
+	
+	
+	
+}
